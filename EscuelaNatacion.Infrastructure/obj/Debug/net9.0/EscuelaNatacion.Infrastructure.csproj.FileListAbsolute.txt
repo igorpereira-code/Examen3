@@ -1,0 +1,17 @@
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\bin\Debug\net9.0\EscuelaNatacion.Infrastructure.deps.json
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\bin\Debug\net9.0\EscuelaNatacion.Infrastructure.runtimeconfig.json
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\bin\Debug\net9.0\EscuelaNatacion.Infrastructure.dll
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\bin\Debug\net9.0\EscuelaNatacion.Infrastructure.pdb
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\bin\Debug\net9.0\EscuelaNatacion.Core.dll
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\bin\Debug\net9.0\EscuelaNatacion.Core.pdb
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\EscuelaNatacion.Infrastructure.csproj.AssemblyReference.cache
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\EscuelaNatacion.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\EscuelaNatacion.Infrastructure.AssemblyInfoInputs.cache
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\EscuelaNatacion.Infrastructure.AssemblyInfo.cs
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\EscuelaNatacion.Infrastructure.csproj.CoreCompileInputs.cache
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\EscuelaN.8A697B3B.Up2Date
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\EscuelaNatacion.Infrastructure.dll
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\refint\EscuelaNatacion.Infrastructure.dll
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\EscuelaNatacion.Infrastructure.pdb
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\EscuelaNatacion.Infrastructure.genruntimeconfig.cache
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Infrastructure\obj\Debug\net9.0\ref\EscuelaNatacion.Infrastructure.dll

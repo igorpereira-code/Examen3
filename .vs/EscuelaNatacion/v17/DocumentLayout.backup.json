@@ -1,0 +1,791 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.api\\controllers\\cursocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|solutionrelative:escuelanatacion.api\\controllers\\cursocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\dtos\\cursodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\dtos\\cursodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.api\\controllers\\estudiantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|solutionrelative:escuelanatacion.api\\controllers\\estudiantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\entities\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\entities\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\dtos\\pagodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\dtos\\pagodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\validators\\pagodtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\validators\\pagodtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\repositories\\pagorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\repositories\\pagorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\services\\pagoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\services\\pagoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\interfaces\\ipagoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\interfaces\\ipagoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\interfaces\\ipagorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\interfaces\\ipagorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.api\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|solutionrelative:escuelanatacion.api\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.api\\controllers\\notificacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|solutionrelative:escuelanatacion.api\\controllers\\notificacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\validators\\notificaciondtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\validators\\notificaciondtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\validators\\cursodtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\validators\\cursodtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\validators\\estudiantedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\validators\\estudiantedtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\repositories\\estudianterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\repositories\\estudianterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\services\\estudianteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\services\\estudianteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\interfaces\\iestudianteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\interfaces\\iestudianteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\interfaces\\iestudianterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\interfaces\\iestudianterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\entities\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\entities\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\entities\\notificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\entities\\notificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\dtos\\estudiantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\dtos\\estudiantedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\repositories\\cursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\repositories\\cursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\services\\cursoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\services\\cursoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\services\\notificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\services\\notificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\validators\\validatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\validators\\validatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\repositories\\notificacionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\repositories\\notificacionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\customentities\\cursoconestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\customentities\\cursoconestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\entities\\curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\entities\\curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\interfaces\\icursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\interfaces\\icursorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\interfaces\\icursoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\interfaces\\icursoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\interfaces\\inotificacionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\interfaces\\inotificacionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\interfaces\\inotificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\interfaces\\inotificacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\data\\taskmanagercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\data\\taskmanagercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\dtos\\notificaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\dtos\\notificaciondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\filters\\validationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\filters\\validationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\data\\configurations\\cursoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\data\\configurations\\cursoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\data\\configurations\\estudianteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\data\\configurations\\estudianteconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\data\\configurations\\notificacionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\data\\configurations\\notificacionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\data\\configurations\\pagoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\data\\configurations\\pagoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.infrastructure\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB710F8A-D3DC-46CA-A021-526818C2EA88}|EscuelaNatacion.Infrastructure\\EscuelaNatacion.Infrastructure.csproj|solutionrelative:escuelanatacion.infrastructure\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.api\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|solutionrelative:escuelanatacion.api\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|solutionrelative:escuelanatacion.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|solutionrelative:escuelanatacion.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|solutionrelative:escuelanatacion.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.api\\escuelanatacion.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1C4B0D09-2E4F-4B91-B42C-624FD9D3FB8B}|EscuelaNatacion.API\\EscuelaNatacion.API.csproj|solutionrelative:escuelanatacion.api\\escuelanatacion.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|d:\\u. cat\u00F3lica\\4to semestre\\tec web 1\\tema 2\\escuelanatacion\\escuelanatacion.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F88CE7CD-72A4-4810-8924-31833C57C694}|EscuelaNatacion.Core\\EscuelaNatacion.Core.csproj|solutionrelative:escuelanatacion.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pago.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Entities\\Pago.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Entities\\Pago.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Entities\\Pago.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Entities\\Pago.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:40:26.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IPagoRepository.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\IPagoRepository.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Interfaces\\IPagoRepository.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\IPagoRepository.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Interfaces\\IPagoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:47:51.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPagoService.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\IPagoService.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Interfaces\\IPagoService.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\IPagoService.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Interfaces\\IPagoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:33:18.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PagoDtoValidator.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Validators\\PagoDtoValidator.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Validators\\PagoDtoValidator.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Validators\\PagoDtoValidator.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Validators\\PagoDtoValidator.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAApwBYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:21:16.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EstudianteController.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Controllers\\EstudianteController.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.API\\Controllers\\EstudianteController.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Controllers\\EstudianteController.cs",
+              "RelativeToolTip": "EscuelaNatacion.API\\Controllers\\EstudianteController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAswGAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:45:26.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CursoController.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Controllers\\CursoController.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.API\\Controllers\\CursoController.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Controllers\\CursoController.cs",
+              "RelativeToolTip": "EscuelaNatacion.API\\Controllers\\CursoController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAswEsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T00:57:00.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CursoDto.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\DTOs\\CursoDto.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\DTOs\\CursoDto.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\DTOs\\CursoDto.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\DTOs\\CursoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:23:51.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PagoDto.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\DTOs\\PagoDto.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\DTOs\\PagoDto.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\DTOs\\PagoDto.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\DTOs\\PagoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:15:03.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PagoRepository.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Repositories\\PagoRepository.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Repositories\\PagoRepository.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Repositories\\PagoRepository.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Repositories\\PagoRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:18:12.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PagoService.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Services\\PagoService.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Services\\PagoService.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Services\\PagoService.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Services\\PagoService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:10:37.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PagoController.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Controllers\\PagoController.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.API\\Controllers\\PagoController.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Controllers\\PagoController.cs",
+              "RelativeToolTip": "EscuelaNatacion.API\\Controllers\\PagoController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwFgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:46:03.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NotificacionController.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Controllers\\NotificacionController.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.API\\Controllers\\NotificacionController.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Controllers\\NotificacionController.cs",
+              "RelativeToolTip": "EscuelaNatacion.API\\Controllers\\NotificacionController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwEsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T23:10:44.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NotificacionDtoValidator.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Validators\\NotificacionDtoValidator.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Validators\\NotificacionDtoValidator.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Validators\\NotificacionDtoValidator.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Validators\\NotificacionDtoValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:21:40.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CursoDtoValidator.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Validators\\CursoDtoValidator.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Validators\\CursoDtoValidator.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Validators\\CursoDtoValidator.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Validators\\CursoDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T15:37:31.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EstudianteDtoValidator.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Validators\\EstudianteDtoValidator.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Validators\\EstudianteDtoValidator.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Validators\\EstudianteDtoValidator.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Validators\\EstudianteDtoValidator.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBAAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:20:56.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EstudianteService.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Services\\EstudianteService.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Services\\EstudianteService.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Services\\EstudianteService.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Services\\EstudianteService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:10:18.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EstudianteRepository.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Repositories\\EstudianteRepository.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Repositories\\EstudianteRepository.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Repositories\\EstudianteRepository.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Repositories\\EstudianteRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAtwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:17:52.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IEstudianteService.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\IEstudianteService.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Interfaces\\IEstudianteService.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\IEstudianteService.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Interfaces\\IEstudianteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:33:01.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IEstudianteRepository.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\IEstudianteRepository.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Interfaces\\IEstudianteRepository.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\IEstudianteRepository.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Interfaces\\IEstudianteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:48:21.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Entities\\Estudiante.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Entities\\Estudiante.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Entities\\Estudiante.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Entities\\Estudiante.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:40:04.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Notificacion.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Entities\\Notificacion.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Entities\\Notificacion.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Entities\\Notificacion.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Entities\\Notificacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:40:09.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EstudianteDto.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\DTOs\\EstudianteDto.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\DTOs\\EstudianteDto.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\DTOs\\EstudianteDto.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\DTOs\\EstudianteDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:14:47.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CursoRepository.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Repositories\\CursoRepository.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Repositories\\CursoRepository.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Repositories\\CursoRepository.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Repositories\\CursoRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:17:23.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CursoService.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Services\\CursoService.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Services\\CursoService.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Services\\CursoService.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Services\\CursoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:46:43.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "NotificacionService.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Services\\NotificacionService.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Services\\NotificacionService.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Services\\NotificacionService.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Services\\NotificacionService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:11:10.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CursoConEstudiantes.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\CustomEntities\\CursoConEstudiantes.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\CustomEntities\\CursoConEstudiantes.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\CustomEntities\\CursoConEstudiantes.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\CustomEntities\\CursoConEstudiantes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T15:02:41.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ValidatorService.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Validators\\ValidatorService.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Validators\\ValidatorService.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Validators\\ValidatorService.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Validators\\ValidatorService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:20:10.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "NotificacionRepository.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Repositories\\NotificacionRepository.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Repositories\\NotificacionRepository.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Repositories\\NotificacionRepository.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Repositories\\NotificacionRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:18:35.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Curso.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Entities\\Curso.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Entities\\Curso.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Entities\\Curso.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Entities\\Curso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:35:12.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ICursoRepository.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\ICursoRepository.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Interfaces\\ICursoRepository.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\ICursoRepository.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Interfaces\\ICursoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:48:14.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ICursoService.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\ICursoService.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Interfaces\\ICursoService.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\ICursoService.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Interfaces\\ICursoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:48:09.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "INotificacionRepository.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\INotificacionRepository.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Interfaces\\INotificacionRepository.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\INotificacionRepository.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Interfaces\\INotificacionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:48:55.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "INotificacionService.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\INotificacionService.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Interfaces\\INotificacionService.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Interfaces\\INotificacionService.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Interfaces\\INotificacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:33:38.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TaskManagerContext.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Data\\TaskManagerContext.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Data\\TaskManagerContext.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Data\\TaskManagerContext.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Data\\TaskManagerContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:16:28.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "NotificacionDto.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\DTOs\\NotificacionDto.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\DTOs\\NotificacionDto.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\DTOs\\NotificacionDto.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\DTOs\\NotificacionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:15:26.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ValidationFilter.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Filters\\ValidationFilter.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Filters\\ValidationFilter.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Filters\\ValidationFilter.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Filters\\ValidationFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:16:11.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CursoConfiguration.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Data\\Configurations\\CursoConfiguration.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Data\\Configurations\\CursoConfiguration.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Data\\Configurations\\CursoConfiguration.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Data\\Configurations\\CursoConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:12:30.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EstudianteConfiguration.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Data\\Configurations\\EstudianteConfiguration.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Data\\Configurations\\EstudianteConfiguration.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Data\\Configurations\\EstudianteConfiguration.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Data\\Configurations\\EstudianteConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:12:51.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "NotificacionConfiguration.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Data\\Configurations\\NotificacionConfiguration.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Data\\Configurations\\NotificacionConfiguration.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Data\\Configurations\\NotificacionConfiguration.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Data\\Configurations\\NotificacionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:13:36.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PagoConfiguration.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Data\\Configurations\\PagoConfiguration.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Data\\Configurations\\PagoConfiguration.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Data\\Configurations\\PagoConfiguration.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Data\\Configurations\\PagoConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:13:13.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Infrastructure\\Mappings\\MappingProfile.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Infrastructure\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "EscuelaNatacion.Infrastructure\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:44:49.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Responses\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.API\\Responses\\ApiResponse.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Responses\\ApiResponse.cs",
+              "RelativeToolTip": "EscuelaNatacion.API\\Responses\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:43:00.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\appsettings.json",
+              "RelativeDocumentMoniker": "EscuelaNatacion.API\\appsettings.json",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\appsettings.json",
+              "RelativeToolTip": "EscuelaNatacion.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T03:10:31.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.API\\WeatherForecast.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\WeatherForecast.cs",
+              "RelativeToolTip": "EscuelaNatacion.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:37:57.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.API\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "EscuelaNatacion.API\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:44:14.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "EscuelaNatacion.API.csproj",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\EscuelaNatacion.API.csproj",
+              "RelativeDocumentMoniker": "EscuelaNatacion.API\\EscuelaNatacion.API.csproj",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.API\\EscuelaNatacion.API.csproj",
+              "RelativeToolTip": "EscuelaNatacion.API\\EscuelaNatacion.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T02:55:08.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "EscuelaNatacion.Core\\Class1.cs",
+              "ToolTip": "D:\\U. Cat\u00F3lica\\4TO SEMESTRE\\TEC WEB 1\\Tema 2\\EscuelaNatacion\\EscuelaNatacion.Core\\Class1.cs",
+              "RelativeToolTip": "EscuelaNatacion.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:53:54.808Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
