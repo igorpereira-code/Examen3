@@ -7,11 +7,11 @@ namespace EscuelaNatacion.Infrastructure.Data.Configurations
     {
         public void Configure(EntityTypeBuilder<Notificacion> builder)
         {
-            builder.HasKey(e => e.IdNotificacion).HasName("PK__Notifica__8270F9A5CC3ED445");
+            builder.HasKey(e => e.Id).HasName("PK__Notifica__8270F9A5CC3ED445");
 
             builder.ToTable("Notificacion");
 
-            builder.Property(e => e.IdNotificacion).HasColumnName("id_notificacion");
+            builder.Property(e => e.Id).HasColumnName("id_notificacion");
             builder.Property(e => e.Estado)
                 .HasDefaultValue(false)
                 .HasColumnName("estado");

@@ -7,11 +7,11 @@ namespace EscuelaNatacion.Infrastructure.Data.Configurations
     {
         public void Configure(EntityTypeBuilder<Pago> builder)
         {
-            builder.HasKey(e => e.IdPago).HasName("PK__Pago__0941B0748E6FDCB3");
+            builder.HasKey(e => e.Id).HasName("PK__Pago__0941B0748E6FDCB3");
 
             builder.ToTable("Pago");
 
-            builder.Property(e => e.IdPago).HasColumnName("id_pago");
+            builder.Property(e => e.Id).HasColumnName("id_pago");
             builder.Property(e => e.Estado)
                 .HasMaxLength(20)
                 .IsUnicode(false)

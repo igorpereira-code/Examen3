@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("08ea33c6-cd18-4b0a-aec4-aa84282718ce")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("EscuelaNatacion.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+356d63af946f29008494de53ff311cacabe9ef6c")]
 [assembly: System.Reflection.AssemblyProductAttribute("EscuelaNatacion.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EscuelaNatacion.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

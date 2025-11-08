@@ -9,3 +9,16 @@ D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Co
 D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\refint\EscuelaNatacion.Core.dll
 D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\EscuelaNatacion.Core.pdb
 D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 2\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\ref\EscuelaNatacion.Core.dll
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\EscuelaNatacion.Core.csproj.AssemblyReference.cache
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\EscuelaNatacion.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\EscuelaNatacion.Core.AssemblyInfoInputs.cache
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\EscuelaNatacion.Core.AssemblyInfo.cs
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\EscuelaNatacion.Core.csproj.CoreCompileInputs.cache
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\EscuelaNatacion.Core.sourcelink.json
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\EscuelaNatacion.Core.dll
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\refint\EscuelaNatacion.Core.dll
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\EscuelaNatacion.Core.pdb
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\bin\Debug\net9.0\EscuelaNatacion.Core.deps.json
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\bin\Debug\net9.0\EscuelaNatacion.Core.dll
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\bin\Debug\net9.0\EscuelaNatacion.Core.pdb
+D:\U. Católica\4TO SEMESTRE\TEC WEB 1\Tema 3\EscuelaNatacion\EscuelaNatacion.Core\obj\Debug\net9.0\ref\EscuelaNatacion.Core.dll

@@ -1,0 +1,34 @@
+﻿# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Rider / JetBrains
+.idea/
+
+# NuGet
+packages/
+*.nupkg
+
+# Logs, caches, databases
+*.log
+*.cache
+*.db
+
+# Binaries
+*.dll
+*.exe
+*.pdb
+*.vsix
+
+# Publish / VS temporary
+.vs/

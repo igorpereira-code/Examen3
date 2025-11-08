@@ -1,11 +1,14 @@
-﻿using EscuelaNatacion.Infrastructure.Data;
+﻿using EscuelaNatacion.Core.CustomEntities;
+using EscuelaNatacion.Core.CustomEntities.Queries;
+using EscuelaNatacion.Core.QueryFilters;
+using EscuelaNatacion.Infrastructure.Data;
 
 
 namespace EscuelaNatacion.Core.Interfaces
 {
     public interface INotificacionService
     {
-        Task<IEnumerable<Notificacion>> GetAllNotificacionesAsync();
+        Task<ResponseData> GetAllNotificacionesAsync(NotificacionQueryFilter filters);
 
         Task<Notificacion> GetNotificacionByIdAsync(int id);
 
@@ -17,6 +20,14 @@ namespace EscuelaNatacion.Core.Interfaces
         Task DeleteNotificacionAsync(Notificacion notificacion);
 
         Task<IEnumerable<Notificacion>> GetNotificacionByIdEstudianteAsync(int id);
+
+        //Queries
+
+        Task<IEnumerable<NotificacionesEnviadasPorTipo>> GetNotificacionesEnviadasPorTipoAsync();
+        Task<IEnumerable<EstudiantesConMasNotificacionesEnviadas>> GetEstudiantesConMasNotificacionesEnviadasAsync();
+
+        Task<IEnumerable<EstudiantesSinNotificaciones>> GetEstudiantesSinNotificacionesAsync();
+
 
     }
 }

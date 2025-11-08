@@ -7,7 +7,7 @@ namespace EscuelaNatacion.Infrastructure.Validators
     {
         public CursoDtoValidator() 
         {
-            RuleFor(x => x.IdCurso)
+            RuleFor(x => x.Id)
                 .GreaterThan(0)
                 .WithMessage("El Id del curso debe ser mayor que 0");
             RuleFor(x => x.CuotaMensual)

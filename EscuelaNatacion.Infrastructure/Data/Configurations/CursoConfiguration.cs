@@ -7,11 +7,11 @@ namespace EscuelaNatacion.Infrastructure.Data.Configurations
     {
         public void Configure(EntityTypeBuilder<Curso> builder)
         {
-            builder.HasKey(e => e.IdCurso).HasName("PK__Curso__5D3F750284E29EF4");
+            builder.HasKey(e => e.Id).HasName("PK__Curso__5D3F750284E29EF4");
 
             builder.ToTable("Curso");
 
-            builder.Property(e => e.IdCurso).HasColumnName("id_curso");
+            builder.Property(e => e.Id).HasColumnName("id_curso");
             builder.Property(e => e.CuotaMensual)
                 .HasColumnType("decimal(10, 2)")
                 .HasColumnName("cuota_mensual");

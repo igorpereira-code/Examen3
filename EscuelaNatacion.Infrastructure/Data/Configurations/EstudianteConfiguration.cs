@@ -7,11 +7,11 @@ namespace EscuelaNatacion.Infrastructure.Data.Configurations
     {
         public void Configure(EntityTypeBuilder<Estudiante> builder)
         {
-            builder.HasKey(e => e.IdEstudiante).HasName("PK__Estudian__E0B2763C4950D772");
+            builder.HasKey(e => e.Id).HasName("PK__Estudian__E0B2763C4950D772");
 
             builder.ToTable("Estudiante");
 
-            builder.Property(e => e.IdEstudiante).HasColumnName("id_estudiante");
+            builder.Property(e => e.Id).HasColumnName("id_estudiante");
             builder.Property(e => e.Apellidos)
                 .HasMaxLength(100)
                 .IsUnicode(false)

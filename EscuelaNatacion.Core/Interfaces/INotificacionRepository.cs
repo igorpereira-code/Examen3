@@ -1,20 +1,30 @@
-﻿using EscuelaNatacion.Infrastructure.Data;
+﻿using EscuelaNatacion.Core.CustomEntities.Queries;
+using EscuelaNatacion.Infrastructure.Data;
 
 namespace EscuelaNatacion.Core.Interfaces
 {
-    public interface INotificacionRepository
+    public interface INotificacionRepository : IBaseRepository<Notificacion>
     {
-        Task<IEnumerable<Notificacion>> GetAllNotificacionesAsync();
 
         Task<Notificacion> GetNotificacionByIdAsync(int id);
-
-
-        Task InsertNotificacionAsync(Notificacion notificacion);
-
-        Task UpdateNotificacionAsync(Notificacion notificacion);
 
         Task DeleteNotificacionAsync(Notificacion notificacion);
 
         Task<IEnumerable<Notificacion>> GetNotificacionByIdEstudianteAsync(int id);
+
+        //Queries
+
+        Task<IEnumerable<NotificacionesEnviadasPorTipo>> GetNotificacionesEnviadasPorTipoAsync();
+        Task<IEnumerable<EstudiantesConMasNotificacionesEnviadas>> GetEstudiantesConMasNotificacionesEnviadasAsync();
+
+        Task<IEnumerable<EstudiantesSinNotificaciones>> GetEstudiantesSinNotificacionesAsync();
+
+
+        /*------------------*/
+        //Task<IEnumerable<Notificacion>> GetAllNotificacionesAsync();
+
+        //Task InsertNotificacionAsync(Notificacion notificacion);
+
+        //Task UpdateNotificacionAsync(Notificacion notificacion);
     }
 }
